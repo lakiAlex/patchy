@@ -57,6 +57,6 @@ Look at a few frames before using it. This prints the frame count and saves fram
 python3 -E -c "from PIL import Image; im = Image.open('docs/demo.gif'); print(im.n_frames); im.seek(5); im.convert('RGB').save('/tmp/frame.png')"
 ```
 
-## The title image
+## The README heading
 
-`docs/title-dark.png` and `docs/title-light.png` are the app icon and the name, as in Lookout's README. `node scripts/make-title.cjs` renders both from `src-tauri/icons/AppIcon.icon/Assets/background.png`.
+The README heading is `docs/icon.png`, a copy of `src-tauri/icons/128x128@2x.png`, next to the name as text. Copy the file again when the icon changes.

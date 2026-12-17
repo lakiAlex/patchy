@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/title-dark.png">
-  <img src="docs/title-light.png" width="176" height="44" alt="Patchy">
-</picture>
+<h1><img src="docs/icon.png" width="44" height="44" align="center" alt=""> Patchy</h1>
 
 Patchy is a macOS security dashboard for a web developer's stack: WordPress core, plugins and themes, PHP, Composer and npm packages, Node.js, nginx, MySQL, MariaDB and Ubuntu servers. It lists new CVEs and advisories, what has no fix yet and what is exploited in the wild, and checks the feeds again every 10 minutes.
 
@@ -111,7 +108,7 @@ pnpm tauri dev     # port 1440, so it runs next to Lookout (1430)
 | `src/components/Update.tsx` | The update button and panel, shared with Lookout, Dispatch and Cells. `VITE_FAKE_UPDATE=1 pnpm tauri dev` shows a made-up update. |
 | `src/styles-base.css` | Shared with Lookout and Dispatch. |
 
-The app icon is a yellow blob with a bandage on its forehead, on an orange tile, built with Icon Composer so the Dock shows it like the other apps. `src-tauri/icons/icon.svg` is the artwork and `src-tauri/icons/build-icon.sh` rebuilds every icon file from it. The README GIF and title are described in [docs/demo-gif.md](docs/demo-gif.md).
+The app icon is a yellow blob with a bandage on its forehead, on an orange tile, built with Icon Composer so the Dock shows it like the other apps. `src-tauri/icons/icon.svg` is the artwork and `src-tauri/icons/build-icon.sh` rebuilds every icon file from it. The README GIF and heading are described in [docs/demo-gif.md](docs/demo-gif.md).
 
 ## Third-party software
 
