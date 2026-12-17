@@ -1,4 +1,4 @@
-<h1><img src="docs/icon.png" width="44" height="44" align="center" alt=""> Patchy</h1>
+<h1><img src="docs/icon.png" width="44" height="47" align="absmiddle" alt=""> Patchy</h1>
 
 Patchy is a macOS security dashboard for a web developer's stack: WordPress core, plugins and themes, PHP, Composer and npm packages, Node.js, nginx, MySQL, MariaDB and Ubuntu servers. It lists new CVEs and advisories, what has no fix yet and what is exploited in the wild, and checks the feeds again every 10 minutes.
 
