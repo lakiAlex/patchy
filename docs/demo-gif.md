@@ -59,4 +59,4 @@ python3 -E -c "from PIL import Image; im = Image.open('docs/demo.gif'); print(im
 
 ## The README heading
 
-The README heading is `docs/icon.png` next to the name as text. It is `src-tauri/icons/128x128@2x.png` with rounded corners and 17 transparent pixels at the bottom, so the icon lines up with the middle of the text. Make it again when the icon changes.
+The README heading is `docs/app-icon.png` next to the name as text. It is `src-tauri/icons/128x128@2x.png` with rounded corners and 17 transparent pixels at the bottom, so the icon lines up with the middle of the text. Make it again when the icon changes.
